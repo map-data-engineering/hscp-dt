@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-07T12:35:32Z",
+  "checked_at": "2026-12-14T18:28:46Z",
   "published_now": true,
-  "latest_bundle_version": 2026120701,
-  "source_checksum": "c7133c1969d3416023be9b05c0e39f50b71966db72bf78f36951d17f1c0c671f",
-  "api_facilities": 6353,
-  "bundle_facilities": 6335,
+  "latest_bundle_version": 2026121401,
+  "source_checksum": "f19482ee8936d6eac7e9f44c8d5efdd6fbe7a5c418d9f01a46238c43e58d6966",
+  "api_facilities": 6466,
+  "bundle_facilities": 6447,
   "excluded": {
-    "facilities_without_region": 18,
+    "facilities_without_region": 19,
     "service_rows_excluded_tier": 0,
     "facilities_without_included_tier": 0,
     "facilities_without_uid": 0,
